@@ -1,0 +1,2 @@
+num = input("your age : ")
+ 

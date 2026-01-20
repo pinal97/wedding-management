@@ -1,0 +1,637 @@
+body {
+	background: #fff;
+	text-align: center;
+	font-family: "Helvetica Neue",Helvetica,Arial,sans-serif !important;
+	font-size: .8em;
+	padding-top: 5px;
+	display: block
+}
+.MainTable {
+	width: 980px;
+	border-top: solid 1px #18747f
+}
+.HeaderTDLogo {
+	background: #fff;
+    background-image: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#E88431), to(#B65505));
+    background-image: -moz-linear-gradient(0% 100% 90deg, #B65505, #E88431);
+    border-radius: 10px;
+    padding: 15px 4px;
+		text-align:center !important;
+		color:white;
+		font-size: 20px;
+}
+.logoText {
+	display: block;
+	margin: 0
+}
+.SP {
+	margin-top: 3px;
+	font-size: 20px
+}
+.HeaderTD {
+	display: inline-block;
+	background: #fff;
+	width: 800px;
+	height: 103px
+}
+.UpperHeader {
+	height: 103px;
+	width: 820px
+}
+.WelcomText {
+	padding-left: 10px;
+	font-weight: 700;
+	vertical-align: middle
+}
+.tdLogin {
+	text-align: right;
+	padding-right: 0;
+	vertical-align: bottom;
+	font-family: Arial, Helvetica, sans-serif;
+	font-style: normal;
+	color: #186E7B;
+	float: right;
+	height: 100px
+}
+A.header-links {
+	color: #186E7B;
+	text-decoration: none
+}
+.login_botton {
+	display: inline;
+	color: #186E7B;
+	background: none;
+	background-color: transparent;
+	cursor: pointer;
+	border: none;
+	vertical-align: middle;
+	margin: 0;
+	padding: 0
+}
+.valignbottom {
+	vertical-align: bottom
+}
+.upperdiv_username {
+	text-align: left;
+	width: 185px;
+	padding-bottom: 8px
+}
+.emailid {
+	display: inline
+}
+.welcome-message
+{
+    display: table-cell;
+    position: static;
+    vertical-align: middle;
+}
+.RadComboBox .rcbInputCell .rcbInput
+{
+    text-transform:lowercase;
+}
+.RadComboBox .rcbInputCell .rcbInput:first-letter
+{
+    text-transform:uppercase;
+}
+.username {
+    color: #666;
+    display: inline-block;
+    font-size: 13.5px;
+    font-weight: 700;
+    margin-bottom: 0;
+    margin-top: 0px;
+}
+#rcmbAcademicYear {
+	border: solid 1px #ccc
+}
+#navigationWrapper {
+	width: 100%;
+	text-align: center;
+	height: 39px;
+	background: url(../images/mainNav_Back.png) repeat-x #fff;
+	z-index: 2000;
+	margin-left: 0px;
+	margin-top: 0
+}
+#navigationWrapper ul#ul_nav {
+	overflow: hidden;
+	height: 39px;
+	width: 980px;
+	margin: 0
+}
+#navigation {
+	width: 823px;
+	text-align: left;
+	position: relative;
+	margin: 0 auto
+}
+#navigation ul {
+	list-style: none;
+	display: block;
+	line-height: 39px;
+	margin: 0;
+	padding: 0
+}
+#navigation ul li {
+	display: block;
+	list-style: none;
+	margin: 0
+}
+#navigation ul li a {
+	color: #EEE;
+	text-decoration: none;
+	font-size: 1em;
+	font-weight: 700;
+	letter-spacing: .03em;
+	padding: 5px 10px
+}
+#navigation ul li a:hover {
+	text-decoration: none;
+	border-bottom: #EEE 3px solid;
+	padding: 5px 10px 2px;
+}
+#navigation ul li a:active {
+	color: #EEE;
+	text-decoration: none;
+	border-bottom: #EEE 3px solid;
+	border-top: #EEE 3px solid;
+	padding: 5px 10px
+}
+#banner ul#menu {
+	width: 100%;
+	height: 39px;
+	position: absolute;
+	z-index: 100;
+	margin: 0
+}
+#banner ul#menu li a.topmenu {
+	float: left;
+	height: 39px;
+	width: 20px;
+	overflow: hidden;
+	border: 0;
+	margin: 0;
+	padding: 0
+}
+#banner #menu li:hover a#nav-so, #banner #menu li a#nav-so:hover, #banner #menu li#selected a#nav-so:hover, #banner #menu li#selected:hover a#nav-so {
+	background-position: -751px -40px;
+	width: 123px
+}
+#banner ul#menu .link_content ul {
+	padding-bottom: 5px;
+	padding-left: 0
+}
+#banner ul#menu .link_content li {
+	background: url(../images/menu_sprite.png) no-repeat 0 3px;
+	/*margin-left: 12px;
+	padding-left: 10px;*/
+	margin: 0;
+	text-align: left;
+	line-height: 1em
+}
+#banner ul#menu .link_content li a:hover {
+	text-decoration: underline;
+	color: #333;
+	padding: 0px;
+	border: none;
+}
+#banner ul#menu .link_content .col-small ul {
+	padding-bottom: 18px;
+	padding-left: 0;
+	margin-left: 0
+}
+#banner ul#menu .link_content .col-small li {
+	background: url(../images/menu_sprite.png) no-repeat -200px -275px;
+	margin-left: 0;
+	padding-left: 18px
+}
+#menu li {
+	float: left;
+	text-align: center;
+	line-height: 39px;
+	list-style-type: none;
+	margin: auto;
+	padding: 0 2px
+}
+ul#menu {
+	color: #18747F;
+	height: 39px;
+	position: absolute;
+	z-index: 99;
+	margin: auto;
+	padding: 0
+}
+ul#menu li {
+	display: block;
+	float: left;
+	/*position: relative;*/
+	z-index: 98;
+	line-height: 38px;
+	font-size: 12px
+}
+ul#menu li.mega div a {
+	font-size: 12px;
+	color: #18747F;
+	text-decoration: none;
+	padding: 0
+}
+ul#menu .link_content {
+	display: none;
+	z-index: 1000;
+	position: absolute;
+	color: #18747F;
+	top: 44px;
+	left: 0;
+	margin-left: -3px;
+	line-height: 1em;
+	background-color: #EEE;
+	padding: 5px
+}
+ul#menu div h3 {
+	color: #4b4b4b;
+	font: bold 13px georgia;
+	padding-bottom: 10px;
+	display: block;
+	width: 12em;
+	border: 0;
+	text-align: left;
+	margin: 0
+}
+ul#menu div h3 span {
+	font-weight: 400;
+	font-size: 11px;
+	display: block;
+	color: #FFF
+}
+ul#menu .col ul li {
+	padding-bottom: 8px;
+	float: none;
+	list-style: none;
+	display: list-item;
+	line-height: 20px;
+	margin: 0
+}
+ul#menu .col ul li span {
+	font-size: 11px;
+	color: #a6bdd6;
+	margin: 0;
+	padding: 0
+}
+ul#menu .col-small ul li {
+	padding-bottom: 8px;
+	float: none;
+	list-style: none;
+	display: list-item;
+	margin: 0
+}
+ul#menu .col-small ul li a:hover {
+	color: #1878e3;
+	border-bottom: 1px dotted #1878e3;
+	background: 0
+}
+ul#menu li.mega-about .link_content {
+	background: #eee;
+	width: 809px;
+	/*min-height: 240px;*/
+	padding-left: 15px;
+	border-right: #18747F 1px solid;
+	border-left: #18747F 1px solid;
+	border-bottom: #18747F 1px solid
+}
+/*ul#menu li.mega-about .classMaster {
+	left: -4px;
+	height: 285px
+}
+ul#menu li.mega-about .classEnroll {
+	left: -71px
+}
+ul#menu li.mega-about .classPre {
+	left: -186px
+}
+ul#menu li.mega-about .classPost {
+	left: -309px
+}
+ul#menu li.mega-about .classResult {
+	left: -439px
+}
+ul#menu li.mega-about .classDegree {
+	left: -501px
+}*/
+ul#menu .link_content .col:first-child {
+	border: 0 #215998;
+	background: 0;
+	/*padding-left: 10px;*/
+	padding: 0;
+	width: 20em;
+	display: block;
+	margin: 0
+}
+ul#menu .link_content .col, ul#menu .link_content .col-small, ul#menu .link_content .col-large {
+	float: left;
+	background: url(../images/menu-bg-divider-rev.png) no-repeat top left;
+	color: #333;
+	font-size: 10px;
+	/*min-height: 140px;*/
+	height: auto;
+	width: 20em;
+	display: block;
+	margin: 0;
+	/*padding: 0 0 0 25px*/
+	padding: 0;
+}
+ul#menu .link_content .col-small {
+	width: 16em;
+	background: 0;
+	margin-top: 0
+}
+ul#menu .link_content .col-large {
+	width: 28em;
+	background: 0;
+	margin-top: 0;
+	font-size: 11px
+}
+.footerContainer {
+	background: #18747f;
+	color: #EEE;	
+	height:auto;
+	font-weight: 700;
+	padding: 10px 10px;	
+	text-align:left;
+}
+.GIPLLink {
+	color: #242424;
+	text-decoration: none;
+	padding-left: 5px
+}
+.GIPLLink:hover {
+	color: #EEE;
+	text-decoration: underline
+}
+h4 {
+	font-size: 18px;
+	display: block;
+	color: #000;
+	text-align: center;
+	width: 980px;
+    /*border:1px double #000;*/
+}
+#ContentPlaceHolder1_up1 h4 {
+	/*background: none repeat scroll 0 0 #eeeeee;*/
+	/*border: 1px solid #18747f;
+	border-radius: 5px;
+	color: #18747f;
+	font-family: Arial;
+	font-size: 14px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	margin-top: 5px;
+	padding: 10px 5px;
+	text-align: left;
+	text-transform: capitalize;
+	width: 962px;*/
+}
+.submitbuttons {
+	border: solid 2px #CCC;
+	background: #005279;
+	–chrome-border-radius: 3px;
+	–moz–border-radius: 3px;
+	–ms–border-radius: 3px;
+	border-radius: 3px;
+	text-align: center;
+	color: #eee;
+	font-weight: 700;
+	font-size: .9em;
+	cursor: pointer;
+	text-decoration: none;
+	padding: 3px 10px
+}
+.submitbuttons_disable {
+	border: solid 2px #CCC;
+	background-image: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#CCC), to(#CCC));
+	background-image: -moz-linear-gradient(0% 100% 90deg, #CCC, #CCC);
+	–chrome-border-radius: 3px;
+	–moz–border-radius: 3px;
+	–ms–border-radius: 3px;
+	border-radius: 3px;
+	text-align: center;
+	color: #000;
+	font-weight: 700;
+	font-size: .9em;
+	cursor:default;
+	text-decoration: none;
+	padding: 3px 10px
+}
+.submitbuttons:hover {
+	color: #005279;
+	background-image: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#CCC), to(#CCC));
+	background-image: -moz-linear-gradient(0% 100% 90deg, #CCC, #CCC);
+	border: solid 2px #005279
+}
+.InnerDiv_Red {
+	background-color: #ba3434;
+	border: 2px solid #fff;
+	border-radius: 5px;
+	color: #fff;
+	background-image: 0
+}
+.OuterDiv_Red {
+	background-color: #fff;
+	line-height: 2em;
+	width: 75%;
+	border: 1px solid #ba3434;
+	border-radius: 5px;
+	font-size: 1.2em;
+	color: #fff;
+	font-weight: 700
+}
+.InnerDiv_Green {
+	background-color: #31ad3f;
+	border: 2px solid #fff;
+	border-radius: 5px;
+	color: #fff;
+	background-image: 0
+}
+.OuterDiv_Green {
+    border: 1px solid #dfdfdf;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 20px;
+    
+}
+.alingRight {
+	text-align: right
+}
+.alingLeft {
+	text-align: left
+}
+.BestView {
+	width: 750px;
+	background-color: #ccc;
+	font-size: .9em;
+	line-height: 2em;
+	text-align: center;
+	font-family: Arial
+}
+.BreakWord {
+	display: table-cell;
+	width: 150px;
+	word-wrap: break-word
+}
+.gridTablereset div table, .gridTablereset tr, .gridTablereset td, .gridTablereset th {
+	border: 1px solid #000;
+	padding: 2px 5px
+}
+.gridTablereset tbody {
+	border: 1px solid #000
+}
+.grid-head {
+	background-repeat: repeat-x;
+	background-color: #18747f;
+	color: #fff
+}
+.grid-head a
+{
+	color:#fff;
+}
+.grid-row {
+	background-color: #fff
+}
+.grid-alternative-row {
+	background-color: #f9faf8
+}
+.grid-border {
+	border: 1px solid #e8e8e8
+}
+.validator {
+	color: #1878e3!important;
+	display: block;
+	margin: 4px 0 4px 75px
+}
+.valignMiddle {
+	vertical-align: middle;
+	line-height: 20px
+}
+.msgMargin {
+	margin: 5px 0
+}
+.HomeText1 {
+	font-size: 2em;
+	color: #368e9b;
+	display: block;
+	width: 100%;
+	text-align: center;
+	font-family: Arial;
+	font-weight: 700;
+	cursor: default;
+	padding: 10px 0
+}
+.HomeContainer {
+	display: block;
+	min-height: 550px;
+	vertical-align: middle
+}
+.HomeContainer1 {
+	display: block;
+	min-height: 430px;
+	vertical-align: middle;
+	margin-top: 220px
+}
+A:hover.header-links, .login_botton:hover {
+	color: #696F5B;
+	text-decoration: underline
+}
+ul#menu .col ul, ul#menu .col-small ul {
+	margin: 0;
+	padding: 0 0 18px
+}
+.marginForUploadInEnrollForm {
+	margin-left: 83px
+}
+.valignForImageInEnrollmentForm {
+	vertical-align: top !important
+}
+.ajax__validatorcallout_callout_table{
+    background-color: transparent !important;
+    border: medium none !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+.ajax__validatorcallout_popup_table{
+    background-color: transparent !important;
+    border: 0 none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 9 !important;
+}
+.ajax__validatorcallout_popup_table_row td {
+	padding: 3px 0 !important;
+	border-color: #000 !important;
+}
+.ajax__validatorcallout_icon_cell {
+	border-left: 1px solid #000 !important;
+	border-top: 1px solid #000 !important;
+}
+.ajax__validatorcallout_error_message_cell {
+	border-top: 1px solid #000 !important;
+	color: #000
+}
+.ajax__validatorcallout_close_button_cell {
+	border-top: 1px solid #000 !important;
+	border-right: 1px solid #000 !important;
+}
+.PasswordTelerik{
+    background: none repeat scroll 0 0 #FFFFFF;
+    border:1px solid #ccc;
+    border-color: #8E8E8E #B8B8B8 #B8B8B8 #8E8E8E;
+    color: #000000;
+    font: 12px "segoe ui",arial,sans-serif;
+    padding: 2px 1px 3px
+}
+.PasswordTelerik:hover,.PasswordTelerik:focus{
+    border-color:#515151
+}
+.PasswordTelerik:disabled{
+    border-color: #D0D0D0;
+    color: #8A8A8A;
+    cursor: default;
+}
+
+
+        .progressBackgroundFilter
+        {
+            position: absolute;
+            top: 0px;
+            bottom: 0px;
+            left: 0px;
+            right: 0px;
+            overflow: hidden;
+            padding: 0;
+            margin: 0;
+            background-color: #fff;
+            filter: alpha(opacity=50);
+            opacity: 0.8;
+            z-index: 999;
+            height: 100%;
+        }
+        .progressBackgroundFilter img
+        {
+            margin: 0 auto;
+            position: absolute;
+            top: 50%;
+            left:50%;
+        }
+
+        .PercentageAsLabel
+        {
+            border:0px none;
+            background-color:transparent;
+            color:#000;
+        }
+
+        .DegreeError{
+            color:Red;
+            float:right;
+            display:inline-block;
+            font-weight:bold;
+        }

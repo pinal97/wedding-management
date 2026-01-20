@@ -1,0 +1,82 @@
+
+
+/* ****** Media Query **** */
+@media (min-width:1024px) and (max-width:1169px)
+{
+   
+}
+@media (min-width:768px) and (max-width:1023px)
+{
+     .sidebar_menu li {
+	list-style: none outside none;
+	/*height: 25px;
+            line-height: 25px;*/
+	background: red; /*url(images/divider.gif) left bottom repeat-x #c6e5ea;*/
+	font-family: Verdana;
+	font-size: 8px;
+	border-bottom : 0.5px solid;
+	text-align: left;
+     }
+	
+}
+
+@media (max-width:767px)
+{
+   .contact-detail ul{float:none}
+   .contact-detail{max-height:10%;}
+
+}
+@media (min-width:480px) and (max-width:599px)
+{
+  
+}
+@media only screen and (min-width: 381px) and (max-width: 480px) 
+{
+ .contact-detail ul{float:none}
+ .contact-detail{max-height:10%;}
+ .form-group  .font_bold{text-align:left !important;}
+}
+@media (max-width : 1224px) {
+	.nav > li > a { padding: 10px 14px;}
+	.sticky-nav {
+    position: relative !important;	
+    }
+    .navbar-inverse .btn-navbar {
+    background-color: #18747F;
+    background-image: none;
+    background-repeat: repeat-x;
+    border: 0 none;
+    color: #ffffff;
+}
+}
+@media (max-width: 1000px)
+{
+        
+	.nav > li > a { padding: 10px 8px;font-size: 10px;}
+	.nav-icon {font-size: 24px;line-height: 36px;}
+}
+
+
+@media screen and (max-width: 980px) 
+{
+    
+}
+@media screen and (max-width: 685px) 
+{
+       
+    .navbar{background:#18747F;}
+    
+    .navbar .nav > li > a{text-align:center;}
+    .form-group  .font_bold{text-align:left !important;}
+   
+}
+@media screen and (max-width: 400px) 
+{
+   
+    .navbar{background:#18747F;}
+    .navbar .btn-navbar{margin-right:25px;}
+    .navbar-fixed-top, .navbar-fixed-bottom, .navbar-static-top{margin-right:0px;margin-left:0px;}
+    .navbar .nav > li > a{text-align:center;}
+    .form-group  .font_bold{text-align:left !important;}
+   
+}
